@@ -1,0 +1,6 @@
+{
+  "prompt": "A dark, cinematic cosmic scene showing a network of planetary bodies. At the edges, a few small, dim, isolated planets sit in shadow. From each of these, multiple thin glowing filaments extend inward, connecting to a dense केंद्रीय cluster of larger, brighter planets. The central cluster is highly interconnected, with many overlapping luminous links forming a tangled web of connections. The edge planets have few connections but are all linked to the densely connected core. Lighting is asymmetrical and intense near the center, fading into darkness at the edges. No text, no symbols, no charts. Emphasize network topology, visual connections, and imbalance in connectivity.",
+  "model": "DALL·E 3",
+  "paradox": "Friendship Paradox",
+  "visual_logic": "Sparse outer nodes connect into a dense central hub where nodes have far more connections, making any sampled node more likely linked to highly connected ones, biasing perception of average connectivity."
+}
